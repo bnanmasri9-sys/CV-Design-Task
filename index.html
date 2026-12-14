@@ -1,0 +1,164 @@
+<body>
+<style>
+/* TODO 1 */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #121212;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* TODO 2 */
+.cv-header {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    text-align: center;
+    padding: 40px;
+    border-radius: 15px;
+} 
+/* TODO 3 */
+.skills {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background: #4caf50;
+    display: inline-block;
+    margin: 5px;
+    border-radius: 20px;
+    padding: 5px 15px;
+}
+
+/* TODO 4: Styled Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #4caf50;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #4caf50;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #263238;
+}
+
+/* TODO 5: Link Styling */
+a {
+    color: #4caf50;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #81c784;
+}
+/* TODO 6: Container Shadow */
+.cv-container {
+    box-shadow: 0 5px 30px rgba(0,0,0,0.3);
+}
+
+/* TODO 7: Circular Profile Image */
+.cv-header img {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #4caf50;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    object-fit: cover;
+}
+
+</style>
+<div class="cv-container">
+
+    <header class="cv-header">
+        <img src="profile.png" alt="الصورة الشخصية">
+        <h1>بينان المصري</h1>
+        <p>مطوّر ويب | طالب في جامعة الأقصى</p>
+        <p>
+            البريد الإلكتروني: bnanmasri9@gmail.com |
+            الهاتف: +970 567496018 |
+            <a href="#">GitHub</a>
+        </p>
+    </header>
+
+    <section>
+        <h2>نبذة عني</h2>
+        <p>
+            طالب شغوف بتطوير الويب، أحب التعلم وبناء مواقع حديثة.
+            أدرس حالياً في جامعة الأقصى، وأركز على تقنيات
+            الواجهة الأمامية مثل HTML و CSS و JavaScript.
+        </p>
+    </section>
+
+    <section>
+        <h2>المهارات</h2>
+        <ul class="skills">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Git & GitHub</li>
+            <li>التصميم المتجاوب</li>
+            <li>حل المشكلات</li>
+            <li>Bootstrap</li>
+            <li>VS Code</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>المؤهلات الدراسية</h2>
+        <table>
+            <tr>
+                <th>الدرجة العلمية</th>
+                <th>المؤسسة</th>
+                <th>السنة الثالثة </th>
+                <th>الحالة</th>
+            </tr>
+            <tr>
+                <td>بكالوريوس إدارة الأعمال</td>
+                <td>جامعة الأقصى</td>
+                <td>2023 - حتى الآن</td>
+                <td>قيد الدراسة</td>
+            </tr>
+            <tr>
+                <td>شهادة الثانوية العامة</td>
+                <td>المدرسة الثانوية</td>
+                <td>2019 - 2023</td>
+                <td>مكتملة</td>
+            </tr>
+            <tr>
+                <td>دورات عبر الإنترنت</td>
+                <td>freeCodeCamp / Coursera</td>
+                <td>2024</td>
+                <td>مكتملة</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>المشاريع</h2>
+        <ul>
+            <li>معرض أعمال شخصي (Portfolio) - موقع شخصي متجاوب.</li>
+            <li>تطبيق آلة حاسبة - باستخدام JavaScript.</li>
+            <li>تطبيق الطقس - يجلب بيانات الطقس من API.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>تواصل معي</h2>
+        <p>
+            <a href="binanmasri9@gmail.com">راسلني عبر البريد</a> |
+            <a href="#">LinkedIn</a> |
+            <a href="#">GitHub</a>
+        </p>
+    </section>
+
+</div>
+<body>
